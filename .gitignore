@@ -1,0 +1,31 @@
+# Environment
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads (don't commit user resumes)
+uploads/
+*.pdf
+*.docx
+*.txt
+!data/sample_resume.txt
+!data/sample_jd.txt
+
+# Pytest
+.pytest_cache/
+.tox/
+
+# Logs
+*.log
+startup_log.txt
+test_fail_log.txt

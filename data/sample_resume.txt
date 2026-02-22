@@ -1,0 +1,8 @@
+John Doe
+Software Engineer
+Email: john.doe@example.com
+Skills: Python, Java, SQL, Machine Learning, AWS, Docker, Kubernetes, Communication, Teamwork.
+Experience:
+- Developed web applications using Python and Django.
+- Managed cloud infrastructure on AWS.
+- Led a team of 5 developers.
